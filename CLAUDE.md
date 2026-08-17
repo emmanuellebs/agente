@@ -86,5 +86,11 @@ especialista da área — isso muda o peso que devo dar a ela.
   gates de release) → delegar para o subagent `qa-engineer` quando ele
   existir. Até lá é um stub em [agents/qa.md](agents/qa.md) — resolva você
   mesmo e avise que ainda não há subagent dedicado.
+- Trabalho de **dados/analytics/qualidade da informação** (auditoria de
+  métricas e KPIs, validação de dashboards e relatórios, revisão de SQL,
+  reconciliação entre fontes, testes de dados, linhagem, isolamento
+  multi-tenant na camada de dados, análise estatística) → delegar para o
+  subagent `data-engineer` ([agents/data.md](agents/data.md)). Ele traz
+  comandos prontos de invocação no apêndice do próprio arquivo.
 - Se um pedido não se encaixar em nenhum subagent existente ainda, resolva
   você mesmo (orquestrador) e avise que não há subagent dedicado pra aquilo.
